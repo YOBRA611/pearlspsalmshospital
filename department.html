@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+
+    <!--favicon-->
+    <link rel="icon" href="logo/WhatsApp Image 2026-01-28 at 15.57.37.jpeg">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="department.css">
+
+    <!-- AOS Animation CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+
+    <title>Department - Pearls & Psalms Hospital</title>
+</head>
+<body>
+    <!--scrollbutton-->
+    <div id="progress">
+        <span id="progress-value">&#9651</span>
+    </div>
+    <!--top-footer-->
+    <section class="top-footer">
+        <div class="box">
+            <div class="icon"><i class="fa fa-phone" aria-hidden="true"></i></div>
+                <div class="text-1">
+                    <p>Emergency line:  <a href="">+254(0)793 444 333</a></p>
+                </div>
+            <div class="social-link-list">
+                <a href="" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+                <a href="" class="social-link"><i class="fa-brands fa-youtube"></i></a>
+            </div>           
+        </div>
+    </section>
+    <header>
+        <!-- WhatsApp Chat Button -->
+        <a href="https://wa.me/?text=Pearls%20&%20Psalms%20Hospital" 
+            class="whatsapp-float" target="_blank" title="Chat with us on WhatsApp">
+            <img src="https://img.icons8.com/color/48/000000/whatsapp--v1.png" alt="WhatsApp Chat">
+        </a>
+
+        <div class="logo-wrapper">
+            <img src="logo/WhatsApp Image 2026-01-28 at 15.57.37.jpeg" class="logo">
+        </div>
+
+
+        <div class="menuToggle"></div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="dropdown">
+                    <button class="dropbtn">Services 
+                        <i class="fa fa-caret-down"></i>
+                    </button>
+                    <ul class="dropdown-content">
+                        <li><a href="early-detection.html">Early Detection & Preventive Healthcare</a></li>
+                        <li><a href="diagnosing.html">Diagnosing & Addressing Behaviour Problems</a></li>
+                        <li><a href="emergency.html">Emergency & Critical Care Services </a></li>
+                        <li><a href="painmanagement.html">Safe and Effective Pain Management</a></li>
+                        <li><a href="laboratory.html">Laboratory Services</a></li>
+                    </ul>
+                </li>
+                <li><a href="department.html">Departments</a></li>
+                <li><a href="appointment.html">Appointments</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!--heros about-->
+    <section class="hero-about">
+        <div class="content">
+            <h2>Departments</h2>
+            <p>Touching lifes through quality healthcare</p>
+        </div>
+    </section>
+    <!--Departments/Services Overview-->
+    <section class="services-section">
+        <h2>Our Departments</h2>
+        <p>Touching lifes through quality healthcare</p>
+        <!-- LEFT SIDEBAR -->
+        <div class="services-sidebar">
+            <button class="dept-btn active" data-target="primary">Primary Care</button>
+            <button class="dept-btn" data-target="criticalcareunit">Critical Care Unit</button>
+            <button class="dept-btn" data-target="specialitysurgical">Speciality Clinic<br>(Surgical)</button>
+            <button class="dept-btn" data-target="speciality">Speciality Clinic</button>
+            <button class="dept-btn" data-target="laboratory">Laboratory</button>
+            <button class="dept-btn" data-target="radiology">Radiology</button>
+            <button class="dept-btn" data-target="Inpatient">Inpatient/Wards</button>
+            <button class="dept-btn" data-target="pharmacy">Pharmacy</button>
+        </div>
+
+        <!-- RIGHT CONTENT -->
+        <div class="services-content">
+        <!-- primary -->
+        <div class="dept-services" id="primary">
+            <h3>1. Geriatrics<br>(Elderly Care)</h3>
+            <div class="service-card" id="geriatric">
+                <div>
+                    <p>The Geriatrics Department is dedicated exclusively to the healthcare needs of older adults aged 60 years and above. We recognize that ageing comes with unique medical, physical, emotional, and social challenges that require specialized attention and compassionate care.
+                        <br/>Our services address chronic illnesses, memory changes, mobility problems, chronic pain, nutritional concerns, and age-related decline in physical and cognitive function. We manage multiple conditions concurrently, ensuring treatments are safe, appropriate, and aligned with each patient’s overall wellbeing and life goals.
+                        <br/>Care is holistic and patient-centered, emphasizing dignity, comfort, and independence. Families and caregivers are actively involved in care planning to ensure continuity and support beyond the hospital setting. Our geriatric services aim to enhance daily functioning, reduce hospitalizations, and promote healthy ageing in a safe and supportive environment.
+                    </p>
+                </div>
+                <div class="pic">
+                    <img src="image/0000cb7663346d27a3622160799eeeaca.jpg" alt="">
+                </div>
+            </div>
+            <h3>2. Doctors Consultation</h3>
+            <div class="service-card" id="doctor-contultation">
+                <div class="pic">
+                    <img src="image/68ad2b2ab8a04c50a16a3ce8be8c351c.jpg" alt="">
+                </div>
+                <div>
+                    <p>Our Doctors’ Consultation services provide patients with access to experienced medical professionals across multiple specialties. Consultations focus on accurate diagnosis, clear communication, and individualized treatment planning. 
+                        <br>Patients receive thorough medical assessments, review of test results, and guidance on treatment options. Special attention is given to elderly patients who may present with multiple or complex health conditions. 
+                        <br>Our goal is to build long-term doctor–patient relationships that promote trust, continuity of care, and improved health outcomes.
+                    </p>
+                </div>
+            </div>
+            <h3>3. General Medicine / Internal Medicine</h3>
+            <div class="service-card" id="general-medicine">
+                <div>
+                    <p>Our General Medicine (Internal Medicine) department forms the foundation of comprehensive adult healthcare within the hospital. We specialize in the diagnosis, treatment, and long-term management of a wide range of acute and chronic medical conditions affecting adults and the elderly. These include diabetes, hypertension, asthma, kidney disease, lung disease, epilepsy, arthritis, heart failure, and stroke follow-up care. 
+                        <br>Patients receive thorough medical evaluations that include detailed history-taking, physical examinations, and appropriate laboratory and diagnostic investigations. Treatment plans are individualized to address not only the illness itself but also contributing lifestyle factors, medication adherence, and long-term disease control. Our goal is to stabilize health conditions, prevent complications, and reduce avoidable hospital admissions.
+                        <br>For elderly patients, care is delivered with particular attention to multiple co-existing conditions, medication interactions, mobility limitations, and age-related vulnerability. Continuous follow-up, preventive screening, and patient education are central to maintaining independence and improving quality of life.
+                    </p>
+                </div>
+                <div class="pic">
+                    <img src="image/d59b4a7317f6185fa4b143a90385a87a.jpg" alt="">
+                </div>
+            </div>
+            <h3>4. Nursing Services</h3>
+            <div class="service-card" id="nursing">
+                <div class="pic">
+                    <img src="image/fdaef8690ef855f16e41057764b7be86.jpg" alt="">
+                </div>
+                <div>
+                    <p>Our Nursing Services deliver continuous, compassionate, and professional care across outpatient, inpatient, and home-based settings. Nurses play a critical role in patient monitoring, medication administration, wound care, and daily support.
+                        <br>Elderly patients benefit from attentive nursing care that prioritizes comfort, dignity, safety, and early detection of complications.
+                        <br>The nursing team works closely with doctors and families to ensure coordinated, high-quality care throughout the patient’s healthcare journey.
+                    </p>
+                </div>
+            </div>
+            <h3>5. Medication & Prescriptions</h3>
+            <div class="service-card" id="medication-&-prescription">
+                <div>
+                    <p>This service ensures safe, accurate, and timely prescribing of medications based on each patient’s diagnosis and clinical needs.
+                        <br>Prescriptions are carefully reviewed to minimize drug interactions, particularly for elderly patients managing multiple conditions. Patients receive clear instructions on medication use and follow-up.
+                        <br>Proper medication management supports treatment effectiveness, reduces adverse effects, and improves long-term health outcomes.
+                    </p>
+                </div>
+                <div class="pic">
+                    <img src="image/a935d239c74a47fe9c8159c6628de360.jpg" alt="">
+                </div>
+            </div>
+            <h3>6. Preventive Health Check-ups</h3>
+            <div class="service-card" id="preventive-health-checkup">
+                <div class="pic">
+                    <img src="image/e8d3ec76f4db278303c92771c3b82b8f.jpg" alt="">
+                </div>
+                <div>
+                    <p>Preventive Health Check-Ups focus on early detection and prevention of disease through regular screening and medical assessments.
+                        <br>Packages may include physical examinations, laboratory tests, imaging, and lifestyle assessments tailored to age and risk factors.
+                        <br>For elderly patients, preventive care helps identify potential health issues early, supports healthy aging, and reduces avoidable hospital admissions.
+                    </p>
+                </div>
+            </div>
+            <h3>7. Maternity care</h3>
+            <div class="service-card" id="maternity">
+                <div>
+                    <p>Our Maternity Care services provide comprehensive support throughout pregnancy, childbirth, and postnatal recovery.
+                        <br>Care includes antenatal visits, labor and delivery support, postnatal monitoring, and education for new mothers. Services are delivered in a safe, supportive environment.
+                        <br>We emphasize maternal safety, healthy newborn outcomes, and emotional support for families during this important life stage.
+                    </p>
+                </div>
+                <div class="pic">
+                    <img src="image/5e330544500f8464b8fcabf90d6bc37a.jpg" alt="">
+                </div>
+            </div>
+            <h3>8. Antenatal care</h3>
+            <div class="service-card" id="antenatal">
+                <div class="pic">
+                    <img src="image/b71d8186fd5deebb7436f5bcfff01633.jpg" alt="">
+                </div>
+                <div>
+                    <p>Our antenatal care services are designed to support mothers throughout pregnancy, ensuring the health and safety of both mother and baby. We provide comprehensive prenatal monitoring that includes routine check-ups, laboratory testing, ultrasound imaging, blood pressure monitoring, and screening for pregnancy-related complications.
+                        <br>Expectant mothers receive education on nutrition, physical activity, danger signs during pregnancy, birth preparedness, and newborn care. Early identification of risks allows for timely intervention and referral when necessary.
+                        <br>Our team creates a supportive and reassuring environment, guiding mothers through each stage of pregnancy while promoting positive outcomes and confidence in maternal health.
+                    </p>
+                </div>
+            </div>
+            <h3>9. Family planning</h3>
+            <div class="service-card" id="family-planning">
+                <div>
+                    <p>Our family planning services offer confidential, respectful, and comprehensive reproductive healthcare to individuals and couples. We provide counseling on a wide range of modern contraceptive options, helping clients make informed decisions based on health needs, family goals, and personal preferences.
+                        <br>Services include method selection, education on correct use, follow-up visits, and management of side effects. We emphasize safety, effectiveness, and long-term satisfaction with chosen family planning methods.
+                        <br>By promoting responsible family planning, we support maternal health, child wellbeing, and overall family stability across all stages of life.
+                    </p>
+                </div>
+                <div class="pic">
+                    <img src="image/images.jpg" alt="">
+                </div>
+            </div>
+            <h3>10. Minor Medical Procedures</h3>
+            <div class="service-card" id="minor-medical-procedures">
+                <div class="pic">
+                    <img src="image/dc58fd8364b593db5d8a295527ed9384.jpg" alt="">
+                </div>
+                <div>
+                    <p>We offer a range of Minor Medical Procedures performed safely by qualified healthcare professionals.
+                        <br>These include wound suturing, abscess drainage, dressing changes, catheter insertion, and other low-risk interventions.
+                        <br>Minor procedures are carried out efficiently to reduce discomfort, prevent complications, and allow patients to recover quickly.
+                    </p>
+                </div>
+            </div>
+            <h3>11. Health Education & Counseling</h3>
+            <div class="service-card" id="health-education-&-counseling">
+                <div>
+                    <p>Health Education and Counseling empower patients and families with knowledge to manage their health effectively.
+                        <br>Topics include disease management, medication adherence, nutrition, physical activity, mental wellbeing, and lifestyle modification.
+                        <br>Education is especially important for elderly patients and caregivers, helping them make informed decisions and maintain independence.
+                    </p>
+                </div>
+                <div class="pic">
+                    <img src="image/0cb74d79d77a48f6ae8ae6524cb2b014.jpg" alt="">
+                </div>
+            </div>
+        </div>
+        <!-- critical care unit -->
+        <div class="dept-services" id="criticalcareunit">
+            <h3>1. 24-hour emergency response <br>and patient stabilization</h3>
+            <div class="service-card" id="24hour-emergency-response-and-patient-stabilization">
+                <div>
+                    <p>Our 24-hour Emergency Response service provides immediate medical attention for acute illnesses, injuries, and life-threatening conditions.
+                    <br>Patients receive rapid assessment, stabilization, and initiation of treatment by trained emergency staff.
+                    <br>Prompt emergency care is critical for elderly patients, where early intervention can significantly improve survival and recovery outcomes.
+                    </p>
+                </div>
+                <div class="pic">
+                    <img src="image/eb48cfc501f26be94d9adcc8eec4e5e7.jpg" alt="">
+                </div>
+            </div>
+            <h3>2. Intensive Care Unit (ICU) <br>and High Dependency Unit (HDU)</h3>
+            <div class="service-card" id="Intensive-Care-Unit(ICU)-and-High-Dependency-Unit(HDU)">
+                <div class="pic">
+                    <img src="image/4aaf26687e0d20c6efa2da0b1d8ee39c.jpg" alt="">
+                </div>
+                <div>
+                    <p>The ICU and HDU provide advanced care for critically ill patients requiring close monitoring and specialized medical support.
+                    <br>Services include continuous vital sign monitoring, ventilatory support, advanced medication therapy, and multidisciplinary care.
+                    <br>Special consideration is given to elderly patients to balance intensive treatment with comfort, dignity, and overall wellbeing.
+                    </p>
+                </div>
+            </div>
+            <h3>3. Cardiac and respiratory <br>emergency management</h3>
+            <div class="service-card" id="Cardiac-and-respiratory-emergency-management">
+                <div>
+                    <p>This service focuses on the rapid diagnosis and treatment of heart and lung emergencies such as heart attacks, heart failure exacerbations, asthma attacks, and respiratory distress.
+                    <br>Timely intervention, continuous monitoring, and coordinated care improve patient outcomes and reduce complications.
+                    <br>Elderly patients benefit from early recognition and specialized management of cardiac and respiratory emergencies.
+                    </p>
+                </div>
+                <div class="pic">
+                    <img src="image/c500fd14b2e85e4fa92073eafb4266e2.jpg" alt="">
+                </div>
+            </div>
+            <h3>4. Ambulance and patient transfer <br>services</h3>
+            <div class="service-card" id="Ambulance-and-patient-transfer-services">
+                <div class="pic">
+                    <img src="image/31dd9e6c81cf4da9de218259bf782ec8.jpg" alt="">
+                </div>
+                <div>
+                    <p>Our Ambulance and Patient Transfer Services ensure safe and timely transportation of patients during emergencies or between healthcare facilities.
+                    <br>Ambulances are equipped with essential medical equipment and staffed by trained personnel to provide care en route.
+                    <br>This service supports continuity of care and rapid access to life-saving interventions when needed.
+                    </p>
+                </div>
+            </div>
+            <h3>5. Post-emergency rehabilitation <br>and follow-up care</h3>
+            <div class="service-card" id="Post-emergency-rehabilitation-and-follow-up-care">
+                <div>
+                    <p>Post-Emergency Rehabilitation and Follow-Up Care support patients as they recover from serious illness, surgery, or emergency treatment.
+                    <br>Services include medical reviews, physiotherapy, medication adjustments, and long-term care planning.
+                    <br>For elderly patients, structured follow-up reduces readmissions, restores function, and improves quality of life after hospitalization.
+                    </p>
+                </div>
+                <div class="pic">
+                    <img src="image/6cab7c9ab0bc2961ee92a786afde1ecd.jpg" alt="">
+                </div>
+            </div>
+            <h3>6. Close monitoring of critically Ill patients</h3>
+            <div class="service-card" id="Close-monitoring-of-critically-Ill-patients">
+                <div class="pic">
+                    <img src="image/6d3f2dc4d5c88bb17ac0d7d0534dca54.jpg" alt="">
+                </div>
+                <div>
+                    <p>We provide continuous and intensive monitoring for patients whose conditions require close medical observation. This service is essential for individuals with unstable vital signs, severe infections, respiratory distress, or complications from chronic illnesses.
+                    <br>Patients are monitored using advanced equipment that tracks heart rate, blood pressure, oxygen levels, and neurological status. Medical and nursing teams remain on standby to respond immediately to any deterioration.
+                    <br>This level of monitoring ensures early detection of complications, timely interventions, and improved survival outcomes, especially for elderly and high-risk patients.
+                    </p>
+                </div>
+            </div>
+            <h3>8. Inpatient critical care for elderly <br>and general patients</h3>
+            <div class="service-card" id="Inpatient-critical-care-for-elderly-and-general-patients">
+                <div>
+                    <p>Our inpatient critical care services offer advanced medical support for patients with life-threatening or complex medical conditions. We cater to both elderly and general patients who require constant supervision, specialized treatment, and intensive nursing care.
+                    <br>Treatment includes respiratory support, cardiac monitoring, medication management, nutritional support, and infection control. Care plans are individualized, taking into account age-related vulnerabilities, existing chronic conditions, and overall prognosis.
+                    <br>The goal is stabilization, recovery, and safe transition to lower levels of care or rehabilitation, while preserving dignity and comfort at all stages of treatment.
+                    </p>
+                </div>
+                <div class="pic">
+                    <img src="image/7308489bb007e268c81dab0f32a4fcdb.jpg" alt="">
+                </div>
+            </div>
+            <h3>9. Acute stroke management</h3>
+            <div class="service-card" id="Acute-stroke-management">
+                <div class="pic">
+                    <img src="image/966f43429f71a0c78230ecbb0b84be12.jpg" alt="">
+                </div>
+                <div>
+                    <p>Our Acute Stroke Management service provides rapid, coordinated, and life-saving care for patients presenting with signs of stroke. Time is critical in stroke treatment, and our team is trained to act swiftly to reduce brain damage and improve recovery outcomes.
+                    <br>Patients undergo immediate clinical assessment, neurological evaluation, and diagnostic imaging to determine the type and severity of stroke. Treatment focuses on stabilizing vital functions, managing blood pressure, preventing complications, and initiating appropriate medical interventions as early as possible.
+                    <br>Following the acute phase, patients receive structured follow-up care, rehabilitation planning, and long-term management to reduce the risk of recurrence and support functional recovery, particularly for elderly patients who are at higher risk.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <!-- speciality surgical -->
+        <div class="dept-services" id="specialitysurgical">
+            <h3>1. General Surgery</h3>
+            <div class="service-card" id="General-Surgery">
+                <div>
+                    <p>The General Surgery department provides safe, effective, and patient-centered surgical care for a wide range of conditions. Our surgical team performs both elective and emergency procedures using evidence-based techniques and strict safety protocols.
+                    <br>Services include abdominal surgeries, soft tissue procedures, minor surgical interventions, and post-operative wound management. Patients receive comprehensive pre-operative assessments and structured post-operative care to ensure optimal recovery.
+                    <br>Special consideration is given to elderly patients through careful risk assessment, anesthesia planning, pain management, and post-surgical monitoring to minimize complications.
+                    </p>
+                </div>
+                <div class="pic">
+                    <img src="image/bef98aacff55af4d772074d3c782acf3.jpg" alt="">
+                </div>
+            </div>
+            <h3>2. Orthopedics</h3>
+            <div class="service-card" id="Orthopedics">
+                <div class="pic">
+                    <img src="image/07d0fa47d815fb498dc7310ca8ba6ca1.jpg" alt="">
+                </div>
+                <div>
+                    <p>Our Orthopedics service focuses on the diagnosis, treatment, and rehabilitation of conditions affecting bones, joints, muscles, and the musculoskeletal system. We manage fractures, arthritis, joint pain, mobility disorders, and age-related bone conditions.
+                    <br>Treatment options range from conservative management such as medication and physiotherapy to surgical intervention when necessary. Rehabilitation and mobility restoration are central components of care.
+                    <br>For elderly patients, emphasis is placed on fall prevention, pain control, functional independence, and improving overall quality of life.
+                    </p>
+                </div>
+            </div>
+            <h3>3. ENT Surgery</h3>
+            <div class="service-card" id="ENT-Surgery">
+                <div>
+                    <p>Our ENT (Ear, Nose, and Throat) Surgery services address conditions affecting hearing, breathing, speech, and balance. We manage infections, growths, obstructions, and chronic ENT disorders through both medical and surgical approaches.
+                    <br>Procedures are performed with precision and care, supported by thorough pre-operative evaluation and post-operative follow-up. Patients receive education on recovery, medication use, and preventive care.
+                    <br>ENT services are particularly beneficial for elderly patients who may experience hearing loss, chronic sinus issues, or swallowing difficulties that impact daily living.
+                    </p>
+                </div>
+                <div class="pic">
+                    <img src="image/6b2e044a1f2bd8cb243dcc2757ef5655.jpg" alt="">
+                </div>
+            </div>
+            <h3>4. Reconstructive Surgery</h3>
+            <div class="service-card" id="Reconstructive-Surgery">
+                <div class="pic">
+                    <img src="image/b62c0136e7009cd0a5199209353cf208.jpg" alt="">
+                </div>
+                <div>
+                    <p>Reconstructive Surgery focuses on restoring function, appearance, and quality of life following injury, disease, or surgical procedures. Our services address trauma-related defects, post-surgical reconstruction, and correction of functional impairments.
+                    <br>Each case is approached with detailed planning, patient counseling, and individualized surgical strategies. Recovery includes close monitoring and rehabilitation support.
+                    <br>This service plays a vital role in improving physical function, self-esteem, and long-term wellbeing for patients of all ages.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <!-- speciality -->
+        <div class="dept-services" id="speciality">
+            <h3>1. Obstetrics and Gynecology management</h3>
+            <div class="service-card" id="Obstetrics-and-Gynecology-management">
+                <div>
+                    <p>Our Obstetrics and Gynecology services provide comprehensive care for women across all stages of life. We manage pregnancy, childbirth, gynecological conditions, hormonal disorders, and reproductive health concerns.
+                    <br>Services include antenatal care, delivery support, postnatal follow-up, menstrual disorder management, and treatment of gynecological conditions. Patient safety, comfort, and confidentiality are prioritized at all times.
+                    <br>Women receive personalized care supported by medical expertise, modern diagnostics, and continuous monitoring.
+                    </p>
+                </div>
+                <div class="pic">
+                    <img src="image/b51ef5372eb7144679a79f46b81b5c40.jpg" alt="">
+                </div>
+            </div>
+            <h3>2. Physiotherapy and rehabilitation care</h3>
+            <div class="service-card" id="Physiotherapy-and-rehabilitation-care">
+                <div class="pic">
+                    <img src="image/e59ad6189022363d695ae78c768648a8.jpg" alt="">
+                </div>
+                <div>
+                    <p>Physiotherapy and rehabilitation services are designed to restore movement, strength, and functional independence after illness, injury, surgery, or prolonged hospitalization.
+                    <br>Our therapists develop individualized rehabilitation plans that include exercise therapy, mobility training, pain management, and functional re-education. Progress is closely monitored to ensure safe and effective recovery.
+                    <br>Elderly patients benefit greatly from rehabilitation services that help prevent falls, maintain independence, and improve overall quality of life.
+                    </p>
+                </div>
+            </div>
+            <h3>3. Palliative care</h3>
+            <div class="service-card" id="Palliative-care">
+                <div>
+                    <p>Our Palliative Care services focus on improving comfort, dignity, and quality of life for patients with serious or life-limiting illnesses. Care is centered on pain relief, symptom control, emotional support, and compassionate communication.
+                    <br>We support both patients and families through medical, psychological, and spiritual care, ensuring that treatment aligns with patient values and preferences.
+                    <br>Palliative care can be provided alongside curative treatment or as primary care when cure is no longer possible, with special attention to elderly patients and those with chronic conditions.
+                    </p>
+                </div>
+                <div class="pic">
+                    <img src="image/7308489bb007e268c81dab0f32a4fcdb.jpg" alt="">
+                </div>
+            </div>
+            <h3>4. Home-based care</h3>
+            <div class="service-card" id="Home-based-care">
+                <div class="pic">
+                    <img src="image/f66f000136d5f226a9e93323ff8fdb3b.jpg" alt="">
+                </div>
+                <div>
+                    <p>Our Home-Based Care service brings professional medical and nursing care directly to patients in the comfort of their homes. This service is ideal for elderly patients, individuals with limited mobility, and those recovering from illness or surgery.
+                    <br>Care includes medical reviews, nursing procedures, medication administration, wound care, physiotherapy support, and monitoring of chronic conditions. Each care plan is tailored to the patient’s medical needs, living environment, and family support system.
+                    <br>Home-based care promotes comfort, dignity, independence, and continuity of care while reducing unnecessary hospital visits and admissions.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <!-- LABORATORY -->
+        <div class="dept-services" id="laboratory">
+            <h3>1. General laboratory tests</h3>
+            <div class="service-card" id="General-laboratory-tests">
+                <div>
+                    <p>We offer a wide range of general laboratory tests that support accurate diagnosis, treatment planning, and ongoing patient care. These tests include routine blood tests, urine analysis, stool examinations, and basic biochemical investigations.
+                    <br>Our laboratory operates under strict quality and safety standards to ensure reliable and timely results. Tests are conducted using modern equipment and validated procedures.
+                    <br>General laboratory testing is essential for preventive care, disease detection, and monitoring of both acute and chronic conditions, particularly in elderly patients.
+                    </p>
+                </div>
+                <div class="pic">
+                    <img src="image/50fd6f965db2d1671d400c847b0b52c7 (1).jpg" alt="">
+                </div>
+            </div>
+            <h3>2. Specialized laboratory tests</h3>
+            <div class="service-card" id="Specialized-laboratory-tests">
+                <div class="pic">
+                    <img src="image/8459e3edc1d43c5a03b399cc9176d4ef.jpg" alt="">
+                </div>
+                <div>
+                    <p>Specialized laboratory testing provides advanced diagnostic insight for complex and chronic medical conditions. These tests support early detection, disease staging, and treatment evaluation.
+                    <br>Services include hormonal assays, cardiac markers, infection screening, renal and liver function tests, and other specialized investigations as clinically indicated.
+                    <br>Specialized tests are interpreted in close collaboration with clinicians to ensure accurate diagnosis and effective patient management.
+                    </p>
+                </div>
+            </div>
+            <h3>3. Routine and follow-up tests for <br>chronic disease management</h3>
+            <div class="service-card" id="Routine-and-follow-up-tests-for-chronic-disease-management">
+                <div>
+                    <p>This service focuses on continuous monitoring of patients living with long-term medical conditions such as diabetes, hypertension, kidney disease, heart failure, and respiratory illnesses.
+                    <br>Regular testing helps track disease progression, assess treatment effectiveness, and identify complications early. Results guide timely adjustments to medication and care plans.
+                    <br>Routine monitoring is especially important for elderly patients, enabling safer long-term care and improved quality of life.
+                    </p>
+                </div>
+                <div class="pic">
+                    <img src="image/50fd6f965db2d1671d400c847b0b52c7.jpg" alt="">
+                </div>
+            </div>
+        </div>
+        <!-- radiology -->
+        <div class="dept-services" id="radiology">
+            <h3>1. ECG (Electrocardiography)</h3>
+            <div class="service-card" id="ECG">
+                <div>
+                    <p>Electrocardiography (ECG) is used to assess the electrical activity of the heart and detect abnormalities such as arrhythmias, heart attacks, and structural heart conditions.
+                    <br>The test is quick, non-invasive, and performed by trained professionals using reliable equipment. Results are reviewed by clinicians for prompt clinical decision-making.
+                    <br>ECG testing is essential for cardiac assessment, pre-operative evaluation, and monitoring of elderly patients with heart disease.
+                    </p>
+                </div>
+                <div class="pic">
+                    <img src="image/d0a941c71823dca47c7f4b43b434bb54.jpg" alt="">
+                </div>
+            </div>
+            <h3>2. EEG (Electroence<br>phalography)</h3>
+            <div class="service-card" id="EEG">
+                <div class="pic">
+                    <img src="image/1e862e8cb45f4c6d989ef6f528bfe034.jpg" alt="">
+                </div>
+                <div>
+                    <p>EEG testing records electrical activity in the brain and is used to diagnose and monitor neurological conditions such as epilepsy, seizures, and altered consciousness.
+                    <br>The procedure is painless and conducted in a controlled environment to ensure accurate readings. Results assist clinicians in developing appropriate treatment plans.
+                    <br>EEG services support comprehensive neurological care for both elderly and general patients.
+                    </p>
+                </div>
+            </div>
+            <h3>3. Echocardiography</h3>
+            <div class="service-card" id="Echocardiography">
+                <div>
+                    <p>Echocardiography uses ultrasound technology to create detailed images of the heart’s structure and function. It helps assess heart valves, chambers, blood flow, and pumping efficiency.
+                    <br>This test is critical in diagnosing heart failure, valve disorders, and other cardiovascular conditions. It is non-invasive and safe for all age groups.
+                    <br>Elderly patients benefit greatly from echocardiography as part of routine cardiac evaluation and chronic disease management.
+                    </p>
+                </div>
+                <div class="pic">
+                    <img src="image/e5a01a32170905830e8c5f7cb6c5cd5e.jpg" alt="">
+                </div>
+            </div>
+            <h3>4. Lung Function Tests</h3>
+            <div class="service-card" id="Lung-Function-Tests">
+                <div class="pic">
+                    <img src="image/a4c07db664c2af531185c021a4ab3129.jpg" alt="">
+                </div>
+                <div>
+                    <p>Lung Function Tests assess how well the lungs work by measuring airflow, lung capacity, and oxygen exchange. These tests help diagnose and manage asthma, chronic obstructive pulmonary disease (COPD), and other respiratory conditions.
+                    <br>Testing is performed in a controlled setting with clear guidance to ensure accurate results. Findings guide treatment plans and monitor disease progression.
+                    <br>This service is particularly valuable for elderly patients and individuals with chronic respiratory illnesses.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <!--inpatient -->
+        <div class="dept-services" id="Inpatient">
+            <h3>1. Inpatient care</h3>
+            <div class="service-card" id="Inpatient-care">
+                <div>
+                    <p>Our inpatient care services provide structured, round-the-clock medical and nursing support for patients who require hospital admission. Whether admitted for medical management, post-surgical recovery, or close observation, patients receive coordinated care from a multidisciplinary healthcare team.
+                    <br>Each inpatient receives daily medical reviews, continuous nursing monitoring, medication administration, nutritional support, and rehabilitation services when needed. Care plans are regularly updated based on patient progress and response to treatment.
+                    <br>Elderly patients benefit from enhanced safety measures, including fall prevention strategies, pressure sore prevention, infection control, and cognitive monitoring. Our inpatient services focus on recovery, comfort, and safe discharge planning to ensure patients transition smoothly back to home or continued care.
+                    </p>
+                </div>
+                <div class="pic">
+                    <img src="image/14f3b30a0b508f3ee7886e5b33c883ab.jpg" alt="">
+                </div>
+            </div>
+        </div>
+        <!--inpatient -->
+        <div class="dept-services" id="pharmacy">
+            <h3>1. 24-hour pharmacy</h3>
+            <div class="service-card" id="24-hour-pharmacy">
+                <div>
+                    <p>Our 24-hour pharmacy ensures continuous access to essential medications at all times, supporting both inpatients and outpatients.
+                    <br>The pharmacy is stocked with a wide range of prescription medicines, emergency drugs, and chronic disease medications. Pharmacists work closely with clinicians to ensure accurate dispensing and medication safety.
+                    <br>Round-the-clock access is especially critical for elderly patients and emergency cases where timely medication can be life-saving.
+                    </p>
+                </div>
+                <div class="pic">
+                    <img src="image/1854e39c656ad3514cb8fbb8c45be126.jpg" alt="">
+                </div>
+            </div>
+            <h3>2. Medication counseling<br>(critical for elderly patients on multiple drugs)</h3>
+            <div class="service-card" id="Medication-counseling">
+                <div class="pic">
+                    <img src="image/0cb74d79d77a48f6ae8ae6524cb2b014.jpg" alt="">
+                </div>
+                <div>
+                    <p>Medication counseling services focus on safe and effective use of medicines, particularly for elderly patients who may be on multiple medications.
+                    <br>Pharmacists provide clear guidance on dosage, timing, possible side effects, drug interactions, and adherence strategies. Patients and caregivers are encouraged to ask questions and participate actively in care decisions.
+                    <br>This service reduces medication errors, improves treatment outcomes, and enhances patient confidence and safety.
+                    </p>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+    <!-- Chat Button -->
+    <div class="chat-wrapper">
+
+        <div class="chat-tooltip" id="chatTooltip">
+            Chat with us or post a complaint
+            <span class="close-tooltip" onclick="closeTooltip()">×</span>
+        </div>
+
+        <div class="chat-button" onclick="toggleChat()">
+            <i class="fa-solid fa-comments"></i>
+        </div>
+
+    </div>
+
+    <!-- Chat Popup -->
+    <div class="chat-popup" id="chatPopup">
+        <form action="anonymous-complaint.php" method="POST">
+            <h4>Anonymous Complaint</h4>
+            <textarea name="complaint" placeholder="Type your complaint here..." required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </div>
+    <!--footer section-->
+    <footer>
+        <div class="footer-col">
+            <h2>Opening Hours</h2>
+            <ul>
+                <li><span>Monday - Friday: 24 hours</span></li>
+                <li><span>Saturday: 24 hours</span></li>
+                <li><span>Sunday: 24 hours</span></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h2>Quick Links</h2>
+            <ul class="list">
+                <li><a href="Index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h2>Follow Us</h2>
+            <div class="social-icons">
+                <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                <li><a href="#"><i class="fab fa-tiktok"></i></a></li>
+                <li><a href="#"><i class="fab fa-youtube"></i></a></li>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h2>Contact Us</h2>
+            <p>Email: info@pearls-psalmshospital.com</p>
+            <p>Phone: +254(0)793 444 333</p>
+            <p>Address: Kakamega, Kenya</p>
+        </div>
+        <div class="bottom-bar">
+            <p>&copy;2026 Pearls & Psalms Hospital. All rights reserved.</p>
+        </div>
+    </footer>
+    <!--crafted-->
+    <section class="bottom-footer">
+        <div class="craft">
+            <p>Crafted @  <a href="https://wa.me/254700073919?text=Hello%20I%20am%20interested%20in%20your%20services">Brydex Technologies</a></p>
+        </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1500, once: true });
+
+        const menuToggle = document.querySelector('.menuToggle');
+        const header = document.querySelector('header');
+        const dropdowns = document.querySelectorAll('.dropdown');
+
+        // Mobile menu toggle
+        menuToggle.addEventListener('click', e => {
+            e.stopPropagation();
+            header.classList.toggle('active');
+        });
+
+        // Mobile dropdown toggle
+        dropdowns.forEach(dropdown => {
+            const btn = dropdown.querySelector('.dropbtn');
+            const content = dropdown.querySelector('.dropdown-content');
+
+            btn.addEventListener('click', e => {
+                // Only mobile (<=900px)
+                if (window.innerWidth > 900) return;
+
+                e.preventDefault();
+                e.stopPropagation();
+
+                // Close other dropdowns
+                dropdowns.forEach(d => {
+                    if (d !== dropdown) d.classList.remove('active');
+                });
+
+                // Toggle this dropdown
+                dropdown.classList.toggle('active');
+            });
+        });
+
+        // Close dropdowns & mobile menu when clicking outside
+        document.addEventListener('click', e => {
+            if (window.innerWidth <= 900) {
+                dropdowns.forEach(d => d.classList.remove('active'));
+                header.classList.remove('active');
+            }
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('nav ul li a').forEach(link => {
+            link.addEventListener('click', () => {
+                if (window.innerWidth <= 900) {
+                    dropdowns.forEach(d => d.classList.remove('active'));
+                    header.classList.remove('active');
+                }
+            });
+        });
+
+        // Reset on resize
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 900) {
+                dropdowns.forEach(d => d.classList.remove('active'));
+                header.classList.remove('active');
+            }
+        });
+
+
+
+        let calcScrollValue = () => {
+        let scrollProgress = document.getElementById("progress");
+        let progressValue = document.getElementById("progress-value");
+        let pos = document.documentElement.scrollTop;
+        let calcHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        let scrollValue = Math.round((pos * 100)/calcHeight);
+            if (pos > 100) {
+                scrollProgress.style.display = "grid";
+            } else {
+                scrollProgress.style.display = "none";
+            }
+            scrollProgress.addEventListener("click", () => {
+                document.documentElement.scrollTop = 0;
+            });
+            scrollProgress.style.background = `conic-gradient(#38bdf8 ${scrollValue}%, white ${scrollValue}%)`;
+        };
+
+        window.onscroll = calcScrollValue;
+        window.onload = calcScrollValue;
+
+        // Select all buttons and department containers
+        const deptButtons = document.querySelectorAll('.dept-btn');
+        const deptContainers = document.querySelectorAll('.dept-services');
+
+        deptButtons.forEach(button => {
+        button.addEventListener('click', () => {
+
+            // Remove active class from all buttons
+            deptButtons.forEach(btn => btn.classList.remove('active'));
+            button.classList.add('active');
+
+            const targetId = button.getAttribute('data-target');
+
+            // Hide all department containers
+            deptContainers.forEach(div => div.style.display = 'none');
+
+            // Show only the targeted department container
+            const targetDiv = document.getElementById(targetId);
+            if (targetDiv) targetDiv.style.display = 'grid';
+        });
+        });
+
+        // Handle direct links with #hash
+        window.addEventListener('DOMContentLoaded', () => {
+        const hash = window.location.hash.replace('#', '');
+
+        if (hash) {
+            const targetService = document.getElementById(hash);
+
+            if (targetService) {
+            const parentDept = targetService.closest('.dept-services');
+
+            if (parentDept) {
+                // Activate correct department
+                deptContainers.forEach(div => div.style.display = 'none');
+                parentDept.style.display = 'grid';
+
+                // Activate correct button
+                deptButtons.forEach(btn => btn.classList.remove('active'));
+                const activeBtn = document.querySelector(
+                `.dept-btn[data-target="${parentDept.id}"]`
+                );
+                if (activeBtn) activeBtn.classList.add('active');
+
+                // Smooth scroll to service
+                setTimeout(() => {
+                targetService.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }, 200);
+
+                return; // stop default init
+            }
+            }
+        }
+
+        // Default behavior (no hash)
+        const firstButton = document.querySelector('.dept-btn.active') || deptButtons[0];
+        firstButton.click();
+        });
+
+        function toggleChat() {
+            const popup = document.getElementById("chatPopup");
+            popup.style.display = popup.style.display === "block" ? "none" : "block";
+        }
+
+        function closeTooltip() {
+            document.getElementById("chatTooltip").style.display = "none";
+        }
+
+        // Auto hide tooltip after 7 seconds
+        window.onload = function() {
+            setTimeout(function(){
+                const tooltip = document.getElementById("chatTooltip");
+                if(tooltip){
+                    tooltip.style.display = "none";
+                }
+            }, 7000);
+        };
+    </script>
+</body>
+</html>

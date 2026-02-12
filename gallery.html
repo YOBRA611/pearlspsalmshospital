@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+
+    <!--favicon-->
+    <link rel="icon" href="logo/WhatsApp Image 2026-01-28 at 15.57.37.jpeg">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- AOS Animation CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+
+    <title>Gallery - Pearls & Psalms Hospital</title>
+</head>
+<style>
+/*heros about*/
+.hero-about{
+    background: url(image/b946e5d3f0640522eddb13b3e611c488Edited.jpg);
+    background-size: cover;
+    height: 50vh;
+}
+.content{
+    text-align: center;
+    text-shadow: 2px 0px 2px rgb(0, 0, 0);
+    position: absolute;
+    top: 40%;
+    left: 10%;
+}
+.content h2{
+    color: #38bdf8;
+    font-size: 58px;
+}
+.content p{
+    color: #fff;
+    font-size: 20px;
+}
+/* Gallery container */
+.gallery-container {
+  position: relative;
+  max-width: 100%;
+  margin: auto;
+}
+
+/* Slides */
+.mySlides {
+  display: none;
+  text-align: center;
+}
+
+/* Make images responsive */
+.mySlides img {
+  width: 100%;
+  max-width: 800px;   /* adjust if needed */
+  height: auto;
+  margin: 0 auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* Cursor pointer */
+.cursor {
+  cursor: pointer;
+}
+
+/* Prev & Next buttons */
+.prev,
+.next {
+  cursor: pointer;
+  position: absolute;
+  top: 30%;
+  width: auto;
+  padding: 16px;
+  margin-top: -50px;
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  font-size: 20px;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Position next */
+.next {
+  right: 0;
+}
+
+/* Hover effect */
+.prev:hover,
+.next:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+  color: #fff;
+}
+
+/* Number text */
+.numbertext {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  font-size: 12px;
+  color: #000;
+}
+
+/* Caption */
+.caption-container {
+  text-align: center;
+  padding: 10px;
+  color: #fff;
+  font-size: 14px;
+}
+
+/* Thumbnail row */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+/* Thumbnails */
+.column {
+  flex: 0 0 16.66%;
+  max-width: 16.66%;
+  padding: 4px;
+}
+
+.column img {
+  width: 100%;
+}
+
+/* Thumbnail opacity */
+.demo {
+  opacity: 0.6;
+}
+
+.active,
+.demo:hover {
+  opacity: 1;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .column {
+    flex: 0 0 25%;
+    max-width: 25%;
+  }
+
+  .prev,
+  .next {
+    font-size: 16px;
+    padding: 8px;
+    top: 17%;
+    width: auto;
+    padding: 16px;
+    margin-top: -50px;
+  }
+}
+
+/* ===== SMALL PHONES ===== */
+@media (max-width: 480px) {
+  .column {
+    flex: 0 0 33.33%;
+    max-width: 33.33%;
+  }
+
+  .caption-container {
+    font-size: 13px;
+  }
+}
+
+</style>
+<body>
+    <!--scrollbutton-->
+    <div id="progress">
+        <span id="progress-value">&#9651</span>
+    </div>
+    <!--top-footer-->
+    <section class="top-footer">
+        <div class="box">
+            <div class="icon"><i class="fa fa-phone" aria-hidden="true"></i></div>
+                <div class="text-1">
+                    <p>Emergency line:  <a href="">+254(0)793 444 333</a></p>
+                </div>
+            <div class="social-link-list">
+                <a href="" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+                <a href="" class="social-link"><i class="fa-brands fa-youtube"></i></a>
+            </div>           
+        </div>
+    </section>
+    <header>
+        <!-- WhatsApp Chat Button -->
+        <a href="https://wa.me/?text=Pearls%20&%20Psalms%20Hospital" 
+            class="whatsapp-float" target="_blank" title="Chat with us on WhatsApp">
+            <img src="https://img.icons8.com/color/48/000000/whatsapp--v1.png" alt="WhatsApp Chat">
+        </a>
+
+        <div class="logo-wrapper">
+            <img src="logo/WhatsApp Image 2026-01-28 at 15.57.37.jpeg" class="logo">
+        </div>
+
+
+        <div class="menuToggle"></div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="dropdown">
+                    <button class="dropbtn">Services 
+                        <i class="fa fa-caret-down"></i>
+                    </button>
+                    <ul class="dropdown-content">
+                        <li><a href="early-detection.html">Early Detection & Preventive Healthcare</a></li>
+                        <li><a href="diagnosing.html">Diagnosing & Addressing Behaviour Problems</a></li>
+                        <li><a href="emergency.html">Emergency & Critical Care Services </a></li>
+                        <li><a href="painmanagement.html">Safe and Effective Pain Management</a></li>
+                        <li><a href="laboratory.html">Laboratory Services</a></li>
+                    </ul>
+                </li>
+                <li><a href="department.html">Departments</a></li>
+                <li><a href="appointment.html">Appointments</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!--heros about-->
+    <section class="hero-about">
+        <div class="content">
+            <h2>Gallery</h2>
+            <p>Touching lifes through quality healthcare</p>
+        </div>
+    </section>
+    <!--gallery-->
+    <section class="gallery-container">
+        <!-- Full-width images with number text -->
+        <div class="mySlides">
+            <div class="numbertext">1 / 13</div>
+            <img src="image/WhatsApp Image 2026-01-30 at 19.39.59.jpeg" style="width:70%">
+        </div>
+
+        <div class="mySlides">
+            <div class="numbertext">2 / 13</div>
+            <img src="image/WhatsApp Image 2026-01-30 at 19.40.00.jpeg" style="width:70%">
+        </div>
+
+        <div class="mySlides">
+            <div class="numbertext">3 / 13</div>
+            <img src="image/WhatsApp Image 2026-01-30 at 21.00.41.jpeg" style="width:70%">
+        </div>
+
+        <div class="mySlides">
+            <div class="numbertext">4 / 13</div>
+            <img src="image/WhatsApp Image 2026-01-30 at 21.00.42.jpeg" style="width:70%">
+        </div>
+
+        <div class="mySlides">
+            <div class="numbertext">5 / 13</div>
+            <img src="image/WhatsApp Image 2026-01-30 at 21.00.43.jpeg" style="width:70%">
+        </div>
+
+        <div class="mySlides">
+            <div class="numbertext">6 / 13</div>
+            <img src="image/WhatsApp Image 2026-01-30 at 21.00.45.jpeg" style="width:70%">
+        </div>
+
+        <div class="mySlides">
+            <div class="numbertext">7 / 13</div>
+            <img src="image/WhatsApp Image 2026-01-30 at 21.00.46.jpeg" style="width:70%">
+        </div>
+
+        <div class="mySlides">
+            <div class="numbertext">8 / 13</div>
+            <img src="image/WhatsApp Image 2026-01-30 at 21.00.47.jpeg" style="width:70%">
+        </div>
+
+        <div class="mySlides">
+            <div class="numbertext">9 / 13</div>
+            <img src="image/WhatsApp Image 2026-01-30 at 21.00.431.jpeg" style="width:70%">
+        </div>
+
+        <div class="mySlides">
+            <div class="numbertext">10 / 13</div>
+            <img src="image/WhatsApp Image 2026-01-30 at 21.00.49.jpeg" style="width:70%">
+        </div>
+
+        <div class="mySlides">
+            <div class="numbertext">11 / 13</div>
+            <img src="image/WhatsApp Image 2026-01-30 at 21.02.11.jpeg" style="width:70%">
+        </div>
+
+        <div class="mySlides">
+            <div class="numbertext">12 / 13</div>
+            <img src="image/WhatsApp Image 2026-01-30 at 22.00.35.jpeg" style="width:70%">
+        </div>
+
+        <div class="mySlides">
+            <div class="numbertext">13 / 13</div>
+            <img src="image/WhatsApp Image 2026-01-31 at 11.37.23.jpeg" style="width:70%">
+        </div>
+
+        <!-- Next and previous buttons -->
+        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+        <!-- Image text -->
+        <div class="caption-container">
+            <p id="caption"></p>
+        </div>
+
+        <!-- Thumbnail images -->
+        <div class="row">
+            <div class="column">
+            <img class="demo cursor" src="image/WhatsApp Image 2026-01-30 at 19.39.59.jpeg" style="width:100%" onclick="currentSlide(1)">
+            </div>
+            <div class="column">
+            <img class="demo cursor" src="image/WhatsApp Image 2026-01-30 at 19.40.00.jpeg" style="width:100%" onclick="currentSlide(2)">
+            </div>
+            <div class="column">
+            <img class="demo cursor" src="image/WhatsApp Image 2026-01-30 at 21.00.41.jpeg" style="width:100%" onclick="currentSlide(3)">
+            </div>
+            <div class="column">
+            <img class="demo cursor" src="image/WhatsApp Image 2026-01-30 at 21.00.42.jpeg" style="width:100%" onclick="currentSlide(4)">
+            </div>
+            <div class="column">
+            <img class="demo cursor" src="image/WhatsApp Image 2026-01-30 at 21.00.43.jpeg" style="width:100%" onclick="currentSlide(5)">
+            </div>
+            <div class="column">
+            <img class="demo cursor" src="image/WhatsApp Image 2026-01-30 at 21.00.45.jpeg" style="width:100%" onclick="currentSlide(6)">
+            </div>
+            <div class="column">
+            <img class="demo cursor" src="image/WhatsApp Image 2026-01-30 at 21.00.46.jpeg" style="width:100%" onclick="currentSlide(7)">
+            </div>
+            <div class="column">
+            <img class="demo cursor" src="image/WhatsApp Image 2026-01-30 at 21.00.47.jpeg" style="width:100%" onclick="currentSlide(8)">
+            </div>
+            <div class="column">
+            <img class="demo cursor" src="image/WhatsApp Image 2026-01-30 at 21.00.431.jpeg" style="width:100%" onclick="currentSlide(9)">
+            </div>
+            <div class="column">
+            <img class="demo cursor" src="image/WhatsApp Image 2026-01-30 at 21.00.49.jpeg" style="width:100%" onclick="currentSlide(10)">
+            </div>
+            <div class="column">
+            <img class="demo cursor" src="image/WhatsApp Image 2026-01-30 at 21.02.11.jpeg" style="width:100%" onclick="currentSlide(11)">
+            </div>
+            <div class="column">
+            <img class="demo cursor" src="image/WhatsApp Image 2026-01-30 at 22.00.35.jpeg" style="width:100%" onclick="currentSlide(12)">
+            </div>
+            <div class="column">
+            <img class="demo cursor" src="image/WhatsApp Image 2026-01-31 at 11.37.23.jpeg" style="width:100%" onclick="currentSlide(13)">
+            </div>
+        </div>
+    </section>
+    <!-- Chat Button -->
+    <div class="chat-wrapper">
+
+        <div class="chat-tooltip" id="chatTooltip">
+            Chat with us or post a complaint
+            <span class="close-tooltip" onclick="closeTooltip()">×</span>
+        </div>
+
+        <div class="chat-button" onclick="toggleChat()">
+            <i class="fa-solid fa-comments"></i>
+        </div>
+
+    </div>
+
+    <!-- Chat Popup -->
+    <div class="chat-popup" id="chatPopup">
+        <form action="anonymous-complaint.php" method="POST">
+            <h4>Anonymous Complaint</h4>
+            <textarea name="complaint" placeholder="Type your complaint here..." required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </div>
+    <!--footer section-->
+    <footer>
+        <div class="footer-col">
+            <h2>Opening Hours</h2>
+            <ul>
+                <li><span>Monday - Friday: 24 hours</span></li>
+                <li><span>Saturday: 24 hours</span></li>
+                <li><span>Sunday: 24 hours</span></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h2>Quick Links</h2>
+            <ul class="list">
+                <li><a href="Index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h2>Follow Us</h2>
+            <div class="social-icons">
+                <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                <li><a href="#"><i class="fab fa-tiktok"></i></a></li>
+                <li><a href="#"><i class="fab fa-youtube"></i></a></li>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h2>Contact Us</h2>
+            <p>Email: info@pearls-psalmshospital.com</p>
+            <p>Phone: +254(0)793 444 333</p>
+            <p>Address: Kakamega, Kenya</p>
+        </div>
+        <div class="bottom-bar">
+            <p>&copy;2026 Pearls & Psalms Hospital. All rights reserved.</p>
+        </div>
+    </footer>
+    <!--crafted-->
+    <section class="bottom-footer">
+        <div class="craft">
+            <p>Crafted @  <a href="https://wa.me/254700073919?text=Hello%20I%20am%20interested%20in%20your%20services">Brydex Technologies</a></p>
+        </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1500, once: true });
+
+        const menuToggle = document.querySelector('.menuToggle');
+        const header = document.querySelector('header');
+        const dropdowns = document.querySelectorAll('.dropdown');
+
+        // Mobile menu toggle
+        menuToggle.addEventListener('click', e => {
+            e.stopPropagation();
+            header.classList.toggle('active');
+        });
+
+        // Mobile dropdown toggle
+        dropdowns.forEach(dropdown => {
+            const btn = dropdown.querySelector('.dropbtn');
+            const content = dropdown.querySelector('.dropdown-content');
+
+            btn.addEventListener('click', e => {
+                // Only mobile (<=900px)
+                if (window.innerWidth > 900) return;
+
+                e.preventDefault();
+                e.stopPropagation();
+
+                // Close other dropdowns
+                dropdowns.forEach(d => {
+                    if (d !== dropdown) d.classList.remove('active');
+                });
+
+                // Toggle this dropdown
+                dropdown.classList.toggle('active');
+            });
+        });
+
+        // Close dropdowns & mobile menu when clicking outside
+        document.addEventListener('click', e => {
+            if (window.innerWidth <= 900) {
+                dropdowns.forEach(d => d.classList.remove('active'));
+                header.classList.remove('active');
+            }
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('nav ul li a').forEach(link => {
+            link.addEventListener('click', () => {
+                if (window.innerWidth <= 900) {
+                    dropdowns.forEach(d => d.classList.remove('active'));
+                    header.classList.remove('active');
+                }
+            });
+        });
+
+        // Reset on resize
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 900) {
+                dropdowns.forEach(d => d.classList.remove('active'));
+                header.classList.remove('active');
+            }
+        });
+
+
+
+        let calcScrollValue = () => {
+        let scrollProgress = document.getElementById("progress");
+        let progressValue = document.getElementById("progress-value");
+        let pos = document.documentElement.scrollTop;
+        let calcHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        let scrollValue = Math.round((pos * 100)/calcHeight);
+            if (pos > 100) {
+                scrollProgress.style.display = "grid";
+            } else {
+                scrollProgress.style.display = "none";
+            }
+            scrollProgress.addEventListener("click", () => {
+                document.documentElement.scrollTop = 0;
+            });
+            scrollProgress.style.background = `conic-gradient(#38bdf8 ${scrollValue}%, white ${scrollValue}%)`;
+        };
+
+        window.onscroll = calcScrollValue;
+        window.onload = calcScrollValue;
+
+        let slideIndex = 1;
+        showSlides(slideIndex);
+
+        // Next/previous controls
+        function plusSlides(n) {
+        showSlides(slideIndex += n);
+        }
+
+        // Thumbnail image controls
+        function currentSlide(n) {
+        showSlides(slideIndex = n);
+        }
+
+        function showSlides(n) {
+        let i;
+        let slides = document.getElementsByClassName("mySlides");
+        let dots = document.getElementsByClassName("demo");
+        let captionText = document.getElementById("caption");
+        if (n > slides.length) {slideIndex = 1}
+        if (n < 1) {slideIndex = slides.length}
+        for (i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+        }
+        for (i = 0; i < dots.length; i++) {
+            dots[i].className = dots[i].className.replace(" active", "");
+        }
+        slides[slideIndex-1].style.display = "block";
+        dots[slideIndex-1].className += " active";
+        captionText.innerHTML = dots[slideIndex-1].alt;
+        }
+
+        function toggleChat() {
+            const popup = document.getElementById("chatPopup");
+            popup.style.display = popup.style.display === "block" ? "none" : "block";
+        }
+
+        function closeTooltip() {
+            document.getElementById("chatTooltip").style.display = "none";
+        }
+
+        // Auto hide tooltip after 7 seconds
+        window.onload = function() {
+            setTimeout(function(){
+                const tooltip = document.getElementById("chatTooltip");
+                if(tooltip){
+                    tooltip.style.display = "none";
+                }
+            }, 7000);
+        };
+    </script>
+</body>
+</html>
